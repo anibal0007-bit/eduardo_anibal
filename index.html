@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Los detectives informáticos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <h1 class="titulo-principal">Los detectives informáticos</h1>
+    <p><strong>Autores:</strong> Aníbal Rey - Eduardo Tacoronte</p>
+    <p><strong>Licencia:</strong> CC BY-SA 4.0</p>
+  </header>
+
+  <main class="contenido-principal">
+    
+    <section id="introducción" class="seccion">
+      <h2 class="titulo-seccion">🎯 Objetivo del OA</h2>
+      <p>Aprender qué son las variables, cómo crearlas, saber su tipo y operar con ellas.</p>
+    </section>
+
+    <section id="narrativa" class="seccion">
+      <h2 class="titulo-seccion">🕵️‍♂️ Introducción a la misión</h2>
+      <p>Eres un detective informático. El sistema de seguridad de la sala de informática ha sido saboteado por un hacker. Debes superar los desafíos para reconstruir la lógica del sistema antes de que colapse.</p>
+    </section>
+
+    <section id="teoria" class="seccion">
+      <h2 class="titulo-seccion">📚 ¿Qué son las variables y los tipos de datos?</h2>
+      <p>Una <strong>variable</strong> es un espacio en memoria con un nombre, donde almacenamos un valor que puede cambiar durante la ejecución del programa.</p>
+      <p>Ejemplo en JavaScript:</p>
+      <pre><code>let nombre = "Ana"; // tipo string
+let edad = 25;      // tipo number
+let activo = true;  // tipo boolean</code></pre>
+    </section>
+
+    <section id="imprimir" class="seccion">
+      <h2 class="titulo-seccion">🖥️ ¿Cómo imprimir variables en la consola?</h2>
+      <p>Para mostrar el valor de una variable en JavaScript usamos <code>console.log()</code>. Esto imprime el contenido en la consola del navegador.</p>
+      <pre><code>let nombre = "Ana";
+let edad = 14;
+
+console.log("Mi nombre es", nombre);    // muestra: Mi nombre es Ana
+console.log("Tengo", edad, "años");     // muestra: Tengo 14 años</code></pre>
+    </section>
+
+    <section id="actividad1" class="seccion actividad">
+      <h2 class="titulo-seccion">🔍 Desafío 1: Buscando pistas</h2>
+      <p>Investigando descubres que hay 6 máquinas afectadas. Además en el registro de la red aparece un acceso no autorizado de un usuario llamado DarkCode. También verificas que en este momento el virus no está activo. </p>
+      <p>Guarda los datos encontrados en las variables maquinas_afectadas, usuario_sospechoso y virus_activo. Luego imprímelos en la consola para enviar la información a centro de investigaciones.</p>
+      <p>(Cuando tu profesor te corrija puedes ganar hasta 6 puntos de experiencia. Necesitas al menos 4 puntos de experiencia para pasar al segundo desafío).</p>
+
+      <!-- editor js embebido -->
+      <div class="editor-consola">
+        <h3>Editor JS</h3>
+        <textarea id="codigo1" class="editor-codigo" rows="6" cols="60"></textarea><br>
+        <button class="boton" onclick="ejecutarEditor('codigo1', 'consola1')">Ejecutar</button>
+        <br><br>
+        <h4>📋 Consola:</h4>
+        <pre id="consola1" class="consola-js"></pre>
+      </div>
+    </section>
+
+    <section id="teoria2" class="seccion">
+      <h2 class="titulo-seccion">📚 ¿Qué son los tipos de datos?</h2>
+      <p>Cuando creás una variable le puedes asignar un valor. Pero no todos los valores son iguales: puede ser un número, un texto, verdadero o falso, etc. A eso se le llama tipo de dato.</p>
+      <p>En programación, es muy importante saber qué tipo de dato estás usando, porque eso define qué podés hacer con él.</p>
+    </section>
+
+    <section id="imprimir2" class="seccion">
+      <h2 class="titulo-seccion">🖥️ ¿Cómo imprimir el tipo de dato de una variable en la consola?</h2>
+      <p>Para mostrar el tipo de dato de una variable en JavaScript usamos <code>typeof</code> dentro de <code>console.log()</code>.</p>
+      <pre><code>let nombre = "Juan";
+let edad = 15;
+let es_estudiante = true;
+
+console.log("nombre es de tipo", typeof nombre);               // Muestra: nombre es de tipo string
+console.log("edad es de tipo", typeof edad);                   // Muestra: edad es de tipo number
+console.log("es_estudiante es de tipo", typeof es_estudiante); // Muestra: es_estudiante es de tipo boolean
+      </code></pre>
+    </section>
+
+    <section id="actividad2" class="seccion actividad">
+      <h2 class="titulo-seccion">🧠 Desafío 2: Análisis de Evidencia</h2>
+      <p>Tu informe fue recibido por la Central de Operaciones. Ahora, los analistas necesitan saber el tipo de dato de cada una de las variables para asegurarse de que la información sea válida y procesable por los sistemas de seguridad.</p>
+      <p>Utiliza typeof y console.log() para averiguar el tipo de cada una de ellas.</p>
+
+      <!-- editor js embebido -->
+      <div class="editor-consola">
+        <h3>Editor JS</h3>
+        <textarea id="codigo2" class="editor-codigo" rows="6" cols="60"></textarea><br>
+        <button class="boton" onclick="ejecutarEditor('codigo2', 'consola2')">Ejecutar</button>
+        <br><br>
+        <h4>📋 Consola:</h4>
+        <pre id="consola2" class="consola-js"></pre>
+      </div>
+    </section>
+
+
+    <section id="teoria-operadores" class="seccion">
+      <h2 class="titulo-seccion">📐 ¿Qué son los operadores aritméticos?</h2>
+      <p>Los <strong>operadores aritméticos</strong> nos permiten realizar <em>operaciones matemáticas</em> con variables y números en JavaScript. Son herramientas básicas que usamos para sumar, restar, multiplicar, dividir y más.</p>
+
+      <p>Los operadores más comunes son:</p>
+      <ul style="margin-left: 50px;">
+        <li><code>+</code> suma</li>
+        <li><code>-</code> resta</li>
+        <li><code>*</code> multiplicación</li>
+        <li><code>/</code> división</li>
+        <li><code>%</code> módulo (resto de una división)</li>
+      </ul>
+
+      <p><strong>Ejemplo:</strong></p>
+      <pre><code>
+    let a = 7;
+    let b = 3;
+
+    console.log(a + b);   // muestra: 10
+    console.log(a % b);   // muestra: 1 (porque 7 dividido 3 da 2 y resto 1)</code></pre>
+
+    </section>
+
+    <section id="actividad3" class="seccion actividad">
+      <h2 class="titulo-seccion">🔧 Desafío 3: Reparación del sistema</h2>
+      <p>¡Buen trabajo, detective! Gracias a tu análisis, la Central de Operaciones logró neutralizar el ataque de DarkCode. Sin embargo, aún quedan 6 máquinas afectadas que deben ser reparadas.</p>
+      <p>Para restaurarlas, deberás responder correctamente 6 preguntas de operaciones aritméticas con variables.</p>
+
+      <!-- editor js embebido -->
+      <div class="editor-consola">
+        <h3>Editor JS:</h3>
+        
+        <textarea id="codigo3" class="editor-codigo" rows="20" cols="60" readonly>
+          let correctas = 0;
+
+          // Pregunta 1
+          let resp1 = Number(prompt("¿Cuál es el resultado de: let a = 5; let b = 3; a + b ?"));
+          if (resp1 === 8) correctas++;
+
+          // Pregunta 2
+          let resp2 = Number(prompt("¿Cuál es el resultado de: let x = 10; x - 4 ?"));
+          if (resp2 === 6) correctas++;
+
+          // Pregunta 3
+          let resp3 = Number(prompt("¿Cuál es el resultado de: let n = 6; n * 2 ?"));
+          if (resp3 === 12) correctas++;
+
+          // Pregunta 4
+          let resp4 = Number(prompt("¿Cuál es el resultado de: let t = 20; t / 4 ?"));
+          if (resp4 === 5) correctas++;
+
+          // Pregunta 5
+          let resp5 = Number(prompt("¿Cuál es el resultado de: let x = 9; x % 2 ? (módulo)"));
+          if (resp5 === 1) correctas++;
+
+          // Pregunta 6
+          let resp6 = Number(prompt("¿Cuál es el resultado de: let a = 3; let b = 2; (a + b) * 2 ?"));
+          if (resp6 === 10) correctas++;
+
+          // Resultado final
+          console.log("✅ Respuestas correctas: " + correctas + " de 6");
+
+          if (correctas === 6) {
+            console.log("🎉 ¡Felicitaciones! Has reparado todas las máquinas.");
+          } else if (correctas >= 4) {
+            console.log("🔧 Buen trabajo. Has reparado " + correctas + " máquinas. Podés volver a intentarlo para mejorar.");
+          } else {
+            console.log("🚨 Pocas máquinas fueron reparadas. Volvé a intentarlo para salvar el sistema.");
+          }
+        </textarea>
+
+        <br>
+        <button class="boton" onclick="ejecutarEditor('codigo3', 'consola3')">Ejecutar</button>
+        <br><br>
+        <h4>📋 Consola:</h4>
+        <pre id="consola3" class="consola-js"></pre>
+      </div>
+    </section>
+
+    <section id="video" class="seccion seccion-video">
+      <h2 class="titulo-seccion">🎥 Video explicativo</h2>
+      <p>Para terminar veremos un video resumiendo lo aprendido de variables y tipos:</p>
+      <br>
+      <iframe width="560" height="315" src="multimedia/variables.mp4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <br>
+      <iframe width="560" height="315" src="multimedia/operadores.mp4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Compartido bajo licencia Creative Commons BY-SA 4.0</p>
+    <p>Versión inicial del OA - julio 2025</p>
+  </footer>
+
+  <!-- Script global -->
+  <script>
+    const consolaOriginal = console.log;
+
+    function ejecutarEditor(idCodigo, idConsola) {
+      const codigo = document.getElementById(idCodigo).value;
+      const consola = document.getElementById(idConsola);
+      consola.innerText = "";
+
+      console.log = function (...mensajes) {
+        const linea = mensajes.map(msg =>
+          typeof msg === "object" ? JSON.stringify(msg) : String(msg)
+        ).join(" ");
+        consola.innerText += linea + "\n";
+      };
+
+      try {
+        eval(codigo);
+      } catch (error) {
+        consola.innerText += "❌ Error: " + error.message;
+      }
+
+      console.log = consolaOriginal;
+    }
+  </script>
+
+</body>
+</html>
